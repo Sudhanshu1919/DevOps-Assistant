@@ -1,0 +1,2 @@
+2026-12-01T10:00:00Z INFO service started version=1.4.2
+2026-12-01T10:00:01Z ERROR x509: certificate has expired or is not yet valid: current time is after 2026-11-30

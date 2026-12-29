@@ -1,0 +1,3 @@
+2026-12-01T10:00:00Z INFO service started version=1.4.2
+2026-12-01T10:00:01Z ERROR SSL handshake failed: unable to get local issuer
+2026-12-01T10:00:02Z WARN retrying in 5s

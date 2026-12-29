@@ -1,0 +1,2 @@
+2026-12-01T10:00:00Z INFO service started version=1.4.2
+2026-12-01T10:00:01Z CRITICAL npm ERR! code ENOSPC while extracting layer 9

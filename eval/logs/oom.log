@@ -1,0 +1,4 @@
+2026-12-01T10:00:00Z INFO service started version=1.4.2
+2026-12-01T10:00:01Z WARN memory usage at 91%
+2026-12-01T10:00:02Z ERROR container api terminated reason=OOMKilled exitCode=137
+2026-12-01T10:00:03Z ERROR container api terminated reason=OOMKilled exitCode=137

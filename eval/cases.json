@@ -1,0 +1,62 @@
+[
+ {
+  "log": "oom.log",
+  "runbook": "oom-killed"
+ },
+ {
+  "log": "heap.log",
+  "runbook": "oom-killed"
+ },
+ {
+  "log": "disk.log",
+  "runbook": "disk-full"
+ },
+ {
+  "log": "enospc.log",
+  "runbook": "disk-full"
+ },
+ {
+  "log": "pgslots.log",
+  "runbook": "db-connections"
+ },
+ {
+  "log": "pool.log",
+  "runbook": "db-connections"
+ },
+ {
+  "log": "cert.log",
+  "runbook": "tls-certificate"
+ },
+ {
+  "log": "handshake.log",
+  "runbook": "tls-certificate"
+ },
+ {
+  "log": "pull.log",
+  "runbook": "image-pull"
+ },
+ {
+  "log": "dns.log",
+  "runbook": "dns-resolution"
+ },
+ {
+  "log": "gateway.log",
+  "runbook": "upstream-5xx"
+ },
+ {
+  "log": "rbac.log",
+  "runbook": "permission-denied"
+ },
+ {
+  "log": "cascade.log",
+  "runbook": "db-connections"
+ },
+ {
+  "log": "unknown.log",
+  "runbook": null
+ },
+ {
+  "log": "healthy.log",
+  "runbook": null
+ }
+]
